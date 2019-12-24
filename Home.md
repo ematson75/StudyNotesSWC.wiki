@@ -1,2 +1,2 @@
 Welcome to the StudyNotesSWC wiki!
-test
+test 2
